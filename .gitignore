@@ -1,0 +1,23 @@
+﻿# الأسرار وملفات البيئة الفعلية
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# كاش بايثون والاختبارات
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+
+# بيئات افتراضية وملفات المحرر
+venv/
+.venv/
+.vscode/
+.idea/
+
+# سجلات التشغيل المؤقتة (أبقِها لتجنب رفع قواعد بيانات أو سجلات محلية)
+logs/*.db
+logs/*.jsonl
